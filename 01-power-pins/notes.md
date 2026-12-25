@@ -1,5 +1,10 @@
-Power pins supply power to my arduino uno board.
+Power pins supply on my Arduino uno board power to my external sensors and components.
 
-5V and 3.3V comes from the USB cable or barrel jack of the Arduino.
-
-The VIN lets me use external power. I can other types of power source or batteries if I wanted to.
+| Pin | What it does | Be careful |
+|---|---|---|
+| 5V | Power my components with 5V | Might be too much voltage for some components |
+| 3.3V | Provides 3.3V power to my components | Might not be enough or sometimes it is too much for components |
+| GND | All circuits must end on Ground/GND to create a complete circuit | Short circuits, no resistance at all can cause burns or fires and may damage the board
+| VIN | Can use external power supply | IDK |
+              
+            
