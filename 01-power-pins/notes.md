@@ -8,3 +8,4 @@ Power pins supply on my Arduino uno board power to my external sensors and compo
 | VIN | Can use external power supply | IDK |
               
             
+<img width="1216" height="705" alt="image" src="https://github.com/user-attachments/assets/1e32b80c-ad50-4e1c-b935-9b22de04cb76" />
