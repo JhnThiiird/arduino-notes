@@ -2,7 +2,7 @@
 
 An LED on pin 6 slowly fades up and down.
 
-![Circuit](circuit.png)
+![Circuit](FadingLED-Circuit.png)
 
 ## How it works
 analogWrite() is a function for the PWM pins which lets me control how long the HIGH and LOW or ON and OFF of the components. For the LED it lets me control how bright and dim it is.
